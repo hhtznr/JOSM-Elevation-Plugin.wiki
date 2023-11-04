@@ -1,0 +1,70 @@
+**Elevation** is a plugin for the [OpenStreetMap](https://www.openstreetmap.org/) editor [JOSM](https://josm.openstreetmap.de/). It adds functionality for displaying terrain elevation at the mouse pointer location on the map. It is designed to use publicly available elevation data from NASA's [Shuttle Radar Topography Mission (SRTM)](https://www.earthdata.nasa.gov/sensors/srtm). It can be configured to automatically download SRTM elevation data as needed.
+
+# Installation
+1. Copy the plugin JAR file `Elevation.jar` into the JOSM plugins directory. Under Linux, the plugins directory should be located at `$HOME/.local/share/JOSM/plugins`.
+2. Launch JOSM and select `Edit -> Preferences` from the menu bar.
+3. In the opened preferences dialog, select the tab `Plugins`.
+4. In the sub-tab `Plugins`, select radio button option `Available`.
+5. Search for `Elevation: [...]` in the list of available plugins and select the checkbox.
+6. Click the `OK` button at the bottom.
+7. Restart JOSM for the changes to take effect.
+
+# Configuration
+
+## Preferences dialog
+1. From the JOSM menu bar, select `Edit -> Preferences`.
+2. In the opened preferences dialog, select the tab `Elevation Data`.
+3. Adapt the configuration to your needs.
+4. Click the `OK` button at the bottom.
+
+## Configuration options
+
+| Option                                         | Description |
+| ---------------------------------------------- | ----------- |
+| Enable Use of Elevation Data                   | Can be used to disable the plugin without the need to uninstall it. |
+| Preferred SRTM Type                            | The preferred type of SRTM data, either [SRTM1 or SRTM3](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#general). |
+| Max. Size of In-Memory Tile Cache (MiB)        | The maximum size of the cache storing used SRTM tiles in RAM. By practical considerations, the cache size should be set such that at least four SRTM tiles can be stored in RAM. A value of `0` defines an unlimited cache size. |
+| Enable Automatic Downloading of Elevation Data | If disabled, elevation in a map area can only be displayed if appropriate SRTM files have been [manually downloaded](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#manual-download) prior to launching JOSM. |
+| Authorization Bearer Token                     | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
+
+# SRTM elevation data
+
+## General
+SRTM elevation data is subdivided into tiles, each covering 1° in longitude and 1° in latitude. The tiles are identified by the latitude and longitude of their south west (lower left) corner. There are two relevant types of tiles: _SRTM1_ and _SRTM3_.
+
+_SRTM1_ tiles contain elevation data sampled at 1 arc-second and have an uncompressed size of about 25 MiB.
+
+_SRTM3_ tiles contain elevation data sampled at 3 arc-seconds and have an uncompressed size of about 3 MiB.
+
+For more information see [NASA's SRTM user guide](https://lpdaac.usgs.gov/documents/179/SRTM_User_Guide_V3.pdf).
+
+## Downloading SRTM elevation data
+
+### General
+SRTM elevation data files provided by NASA are compressed and have the extension `.hgt.zip`.
+
+SRTM1 files can be downloaded from https://e4ftl01.cr.usgs.gov/MEASURES/SRTMGL1.003/2000.02.11/.
+
+SRTM3 files can be downloaded from https://e4ftl01.cr.usgs.gov/MEASURES/SRTMGL3.003/2000.02.11/.
+
+### Authorization of downloads
+For downloading of files being authorized, NASA requires you to to register an Earthdata user account (free of charge) at [Earthdata Login User Registration](https://urs.earthdata.nasa.gov/users/new/).
+
+### Manual download
+Upon manual download of SRTM files, you will be prompted your Earthdata user name and password.
+
+Manually downloaded SRTM files need to be placed in the subdirectory `elevation/SRTM` of the JOSM cache directory. Under Linux, the JOSM cache directory should be located at `$HOME/.cache/JOSM`. It may be necessary to create both subdirectories `elevation/SRTM`.
+
+Downloaded SRTM files may not be uncompressed or renamed. Otherwise they will not be recognized by the plugin.
+
+### Automatic download
+To enable automatic download by the **Elevation** plugin, you need an Earthdata authorization bearer token that needs to be entered in the **Elevation** plugin preferences.
+
+To generate an authorization bearer token, do the following:
+1. Log into your [Earthdata user account](https://urs.earthdata.nasa.gov/home/).
+2. Click on the menu option `Generate Token`.
+3. Click on the button `GENERATE TOKEN`.
+
+As soon as the token was generated, click on `SHOW TOKEN` or the _copy to clipboard_ option to copy the token. Copy the token into the appropriate text field of the **Elevation** plugin preferences and save it by clicking `OK`.
+
+The token has an expiration date. Therefore, it will need to be recreated and reentered from time to time.
