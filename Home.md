@@ -1,5 +1,7 @@
 **Elevation** is a plugin for the [OpenStreetMap](https://www.openstreetmap.org/) editor [JOSM](https://josm.openstreetmap.de/). It adds functionality for displaying terrain elevation at the mouse pointer location on the map. It is designed to use publicly available elevation data from NASA's [Shuttle Radar Topography Mission (SRTM)](https://www.earthdata.nasa.gov/sensors/srtm). It can be configured to automatically download SRTM elevation data as needed.
 
+![JOSM Elevation Plugin - Local elevation label](https://github.com/hhtznr/JOSM-Elevation-Plugin/assets/57875126/5a0b252e-1c1d-49db-95ec-dcaaa1cfe21b)
+
 # Installation
 1. Copy the plugin JAR file `Elevation.jar` into the JOSM plugins directory. Under Linux, the plugins directory should be located at `$HOME/.local/share/JOSM/plugins`.
 2. Launch JOSM and select `Edit -> Preferences` from the menu bar.
