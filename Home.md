@@ -25,7 +25,7 @@
 | ---------------------------------------------- | ----------- |
 | Enable Use of Elevation Data                   | Can be used to disable the plugin without the need to uninstall it. |
 | Preferred SRTM Type                            | The preferred type of SRTM data, either [SRTM1 or SRTM3](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#general). |
-| Max. Size of In-Memory Tile Cache (MiB)        | The maximum size of the cache storing used SRTM tiles in RAM. By practical considerations, the cache size should be set such that at least four SRTM tiles can be stored in RAM. A value of `0` defines an unlimited cache size. |
+| Max. Size of In-Memory Tile Cache (MiB)        | The maximum size of the cache storing used SRTM tiles in RAM. By practical considerations, the cache size should be set such that at least four SRTM tiles can be stored in RAM. |
 | Enable Automatic Downloading of Elevation Data | If disabled, elevation in a map area can only be displayed if appropriate SRTM files have been [manually downloaded](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#manual-download) prior to launching JOSM. |
 | Authorization Bearer Token                     | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
 
