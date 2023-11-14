@@ -1,6 +1,6 @@
-**Elevation** is a plugin for the [OpenStreetMap](https://www.openstreetmap.org/) editor [JOSM](https://josm.openstreetmap.de/). It adds functionality for displaying terrain elevation at the mouse pointer location on the map. It is designed to use publicly available elevation data from NASA's [Shuttle Radar Topography Mission (SRTM)](https://www.earthdata.nasa.gov/sensors/srtm). It can be configured to automatically download SRTM elevation data as needed.
+**Elevation** is a plugin for the [OpenStreetMap](https://www.openstreetmap.org/) editor [JOSM](https://josm.openstreetmap.de/). It adds functionality for displaying terrain elevation at the mouse pointer location on the map as well as elevation contour lines. It is designed to use publicly available elevation data from NASA's [Shuttle Radar Topography Mission (SRTM)](https://www.earthdata.nasa.gov/sensors/srtm). It can be configured to automatically download SRTM elevation data as needed.
 
-![JOSM Elevation Plugin - Local elevation label](https://github.com/hhtznr/JOSM-Elevation-Plugin/assets/57875126/5a0b252e-1c1d-49db-95ec-dcaaa1cfe21b)
+![JOSM Elevation Plugin 0 6 0](https://github.com/hhtznr/JOSM-Elevation-Plugin/assets/57875126/db9163f4-b943-4bdc-8c52-e809d1004952)
 
 # Installation
 1. Copy the plugin JAR file `Elevation.jar` into the JOSM plugins directory. Under Linux, the plugins directory should be located at `$HOME/.local/share/JOSM/plugins`.
@@ -9,7 +9,7 @@
 4. In the sub-tab `Plugins`, select radio button option `Available`.
 5. Search for `Elevation: [...]` in the list of available plugins and select the checkbox.
 6. Click the `OK` button at the bottom.
-7. Restart JOSM for the changes to take effect.
+7. It may be necessary to restart JOSM for the changes to take effect.
 
 # Configuration
 
@@ -25,7 +25,9 @@
 | ---------------------------------------------- | ----------- |
 | Enable Use of Elevation Data                   | Can be used to disable the plugin without the need to uninstall it. |
 | Preferred SRTM Type                            | The preferred type of SRTM data, either [SRTM1 or SRTM3](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#general). |
+| Elevation Value Interpolation                  | The type of value interpolation from the SRTM elevation raster data, either `bilinear` interpolation or `none`. With `bilinear`, the elevation value at a map coordinate will be interpolated from the four closest elevation raster values. With `none`, the elevation value with the raster coordinate which is closest to the map coordinate will be picked. |
 | Max. Size of In-Memory Tile Cache (MiB)        | The maximum size of the cache storing used SRTM tiles in RAM. By practical considerations, the cache size should be set such that at least four SRTM tiles can be stored in RAM. |
+| Enable Elevation Contour Line Layer            | Enables a specialized map layer which will display elevation contour lines computed from SRTM data. |
 | Enable Automatic Downloading of Elevation Data | If disabled, elevation in a map area can only be displayed if appropriate SRTM files have been [manually downloaded](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#manual-download) prior to launching JOSM. |
 | Authorization Bearer Token                     | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
 
