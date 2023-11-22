@@ -21,15 +21,19 @@
 
 ## Configuration options
 
-| Option                                         | Description |
-| ---------------------------------------------- | ----------- |
-| Enable Use of Elevation Data                   | Can be used to disable the plugin without the need to uninstall it. |
-| Preferred SRTM Type                            | The preferred type of SRTM data, either [SRTM1 or SRTM3](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#general). |
-| Elevation Value Interpolation                  | The type of value interpolation from the SRTM elevation raster data, either `bilinear` interpolation or `none`. With `bilinear`, the elevation value at a map coordinate will be interpolated from the four closest elevation raster values. With `none`, the elevation value with the raster coordinate which is closest to the map coordinate will be picked. |
-| Max. Size of In-Memory Tile Cache (MiB)        | The maximum size of the cache storing used SRTM tiles in RAM. By practical considerations, the cache size should be set such that at least four SRTM tiles can be stored in RAM. |
-| Enable Elevation Contour Line Layer            | Enables a specialized map layer which will display elevation contour lines computed from SRTM data. |
-| Enable Automatic Downloading of Elevation Data | If disabled, elevation in a map area can only be displayed if appropriate SRTM files have been [manually downloaded](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#manual-download) prior to launching JOSM. |
-| Authorization Bearer Token                     | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
+| Option                                         | Default  | Description |
+| ---------------------------------------------- | -------- | ----------- |
+| Enable Use of Elevation Data                   | true     | Can be used to disable the plugin without the need to uninstall it. |
+| Preferred SRTM Type                            | SRTM1    | The preferred type of SRTM data, either [SRTM1 or SRTM3](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#general). |
+| Elevation Value Interpolation                  | bilinear | The type of value interpolation from the SRTM elevation raster data, either `bilinear` interpolation or `none`. With `bilinear`, the elevation value at a map coordinate will be interpolated from the four closest elevation raster values. With `none`, the elevation value with the raster coordinate which is closest to the map coordinate will be picked. |
+| Max. Size of In-Memory Tile Cache              | 128      | The maximum size (MiB) of the cache storing used SRTM tiles in RAM. By practical considerations, the cache size should be set such that at least four SRTM tiles can be stored in RAM. |
+| Enable Elevation Contour Line Layer            | true     | Enables a specialized map layer which will display elevation contour lines computed from SRTM data. |
+| Layer Rendering Map Size Limit                 | 0.1      | Limit value of latitude or longitude (arc degrees) covered by the map view, where, if exceeded, elevation data caching as well as contour line and hillshade rendering will be temporarily switched off to avoid excessive CPU and memory usage. |
+| Contour Line Isostep                           | 10       | Step between adjacent elevation contour lines (meters). |
+| Hillshade Illumination Source Altitude         | 45       | The angle of the hillshade illumination source above the horizon in the range from 0 (horizon) to 90° (overhead). |
+| Hillshade Illumination Source Azimuth          | 315 (NW) | Anglular direction of the hillshade illumination source (N: 0, E: 90°, S: 180°, W: 270°). |
+| Enable Automatic Downloading of Elevation Data | false    | If disabled, elevation in a map area can only be displayed if appropriate SRTM files have been [manually downloaded](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#manual-download) prior to launching JOSM. |
+| Authorization Bearer Token                     | ""       | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
 
 # SRTM elevation data
 
