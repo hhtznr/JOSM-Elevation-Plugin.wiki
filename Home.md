@@ -75,4 +75,4 @@ To generate an authorization bearer token, do the following:
 
 As soon as the token was generated, click on `SHOW TOKEN` or the _copy to clipboard_ option to copy the token. Copy the token into the appropriate text field of the **Elevation** plugin preferences and save it by clicking `OK`.
 
-The token has an expiration date. Therefore, it will need to be recreated and reentered from time to time.
+The token has an expiration date. Therefore, it will need to be recreated and reentered from time to time. A dialog will be shown if downloading of SRTM data fails due to an authorization error.
