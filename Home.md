@@ -32,6 +32,8 @@ This wiki page covers installation and basic configuration. For a more detailed 
 | Enable Elevation Visualization Layer           | true     | Enables a specialized map layer which can display elevation contour lines, hillshade and an elevation raster computed from SRTM data.  |
 | Layer Rendering Map Size Limit                 | 0.1      | Limit value of latitude or longitude (arc degrees) covered by the map view, where, if exceeded, elevation data caching as well as contour line and hillshade rendering will be temporarily switched off to avoid excessive CPU and memory usage. |
 | Contour Line Isostep                           | 10       | Step between adjacent elevation contour lines (meters). |
+| Contour Line Stroke Width                      | 1        | Width of the stroke used to draw elevation contour lines (px). |
+| Contour Line Color                             | #D2B473  | Color of elevation contour lines. |
 | Hillshade Illumination Source Altitude         | 45       | The angle of the hillshade illumination source above the horizon in the range from 0 (horizon) to 90° (overhead). |
 | Hillshade Illumination Source Azimuth          | 315 (NW) | Anglular direction of the hillshade illumination source (N: 0, E: 90°, S: 180°, W: 270°). |
 | Enable Automatic Downloading of Elevation Data | false    | If disabled, elevation in a map area can only be displayed if appropriate SRTM files have been [manually downloaded](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#manual-download) prior to launching JOSM. |
