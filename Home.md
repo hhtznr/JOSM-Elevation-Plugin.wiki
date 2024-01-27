@@ -40,7 +40,7 @@ This wiki page covers installation and basic configuration. For a more detailed 
 | Use Password Authentication                    | false    | Use Earthdata credentials for authorization of SRTM file downloads. |
 | Use Authorization Bearer Token                 | true     | Use an Earthdata authorization bearer token for authorization of SRTM file downloads. |
 | Earthdata User Name                            | ""       | Valid Earthdata user name required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download) if password authentication is selected. |
-| Earthdata Password                             | ""       | Valid Earthdata password required to authorize [automatic downloads]((https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download) if password authentication is selected. |
+| Earthdata Password                             | ""       | Valid Earthdata password required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download) if password authentication is selected. |
 | Earthdata Authorization Bearer Token           | ""       | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
 
 # SRTM elevation data
