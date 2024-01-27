@@ -37,7 +37,11 @@ This wiki page covers installation and basic configuration. For a more detailed 
 | Hillshade Illumination Source Altitude         | 45       | The angle of the hillshade illumination source above the horizon in the range from 0 (horizon) to 90° (overhead). |
 | Hillshade Illumination Source Azimuth          | 315 (NW) | Anglular direction of the hillshade illumination source (N: 0, E: 90°, S: 180°, W: 270°). |
 | Enable Automatic Downloading of Elevation Data | false    | If disabled, elevation in a map area can only be displayed if appropriate SRTM files have been [manually downloaded](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#manual-download) prior to launching JOSM. |
-| Authorization Bearer Token                     | ""       | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
+| Use Password Authentication                    | false    | Use Earthdata credentials for authorization of SRTM file downloads. |
+| Use Authorization Bearer Token                 | true     | Use an Earthdata authorization bearer token for authorization of SRTM file downloads. |
+| Earthdata User Name                            | ""       | Valid Earthdata user name required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download) if password authentication is selected. |
+| Earthdata Password                             | ""       | Valid Earthdata password required to authorize [automatic downloads]((https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download) if password authentication is selected. |
+| Earthdata Authorization Bearer Token           | ""       | Valid Earthdata authorization bearer token required to authorize [automatic downloads](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#automatic-download). |
 
 # SRTM elevation data
 
@@ -70,9 +74,11 @@ Manually downloaded SRTM files need to be placed in the subdirectory `elevation/
 Downloaded SRTM files may not be uncompressed or renamed. Otherwise they will not be recognized by the plugin.
 
 ### Automatic download
-To enable automatic download by the **Elevation** plugin, you need an Earthdata authorization bearer token that needs to be entered in the **Elevation** plugin preferences.
+To enable automatic download by the **Elevation** plugin, you can use your Earthdata credentials (user name and password). Alternatively you can use an Earthdata authorization bearer token.
 
-To generate an authorization bearer token, do the following:
+In each case, this information needs to be entered in the **Elevation** plugin preferences.
+
+If you decide for the authorization bearer token, do the following to generate a token: 
 1. Log into your [Earthdata user account](https://urs.earthdata.nasa.gov/home/).
 2. Click on the menu option `Generate Token`.
 3. Click on the button `GENERATE TOKEN`.
