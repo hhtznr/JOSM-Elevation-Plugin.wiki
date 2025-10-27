@@ -56,24 +56,25 @@ For more information see [NASA's SRTM user guide](https://lpdaac.usgs.gov/docume
 
 ## Downloading SRTM elevation data
 
-### General
-SRTM elevation data files provided by NASA are compressed and have the extension `.hgt.zip`.
+### NASA Earthdata
+#### General
+SRTM elevation data files provided by NASA are compressed and have the extension `.hgt.zip`. NASA's data covers almost the complete Earth.
 
 SRTM1 files can be downloaded from https://e4ftl01.cr.usgs.gov/MEASURES/SRTMGL1.003/2000.02.11/.
 
 SRTM3 files can be downloaded from https://e4ftl01.cr.usgs.gov/MEASURES/SRTMGL3.003/2000.02.11/.
 
-### Authorization of downloads
+#### Authorization of downloads
 For downloading of files being authorized, NASA requires you to to register an Earthdata user account (free of charge) at [Earthdata Login User Registration](https://urs.earthdata.nasa.gov/users/new/).
 
-### Manual download
+#### Manual download
 Upon manual download of SRTM files, you will be prompted your Earthdata user name and password.
 
-Manually downloaded SRTM files need to be placed in the subdirectory `elevation/SRTM` of the JOSM cache directory. Under Linux, the JOSM cache directory should be located at `$HOME/.cache/JOSM`. It may be necessary to create both subdirectories `elevation/SRTM`.
+Manually downloaded Earthdata SRTM files need to be placed in the subdirectories `elevation/Earthdata/SRTM1` and `elevation/Earthdata/SRTM3` of the JOSM cache directory. Under Linux, the JOSM cache directory should be located at `$HOME/.cache/JOSM`. It may be necessary to create the directories.
 
 Downloaded SRTM files may not be uncompressed or renamed. Otherwise they will not be recognized by the plugin.
 
-### Automatic download
+#### Automatic download
 To enable automatic download by the **Elevation** plugin, you can use your Earthdata credentials (user name and password). Alternatively you can use an Earthdata authorization bearer token.
 
 In each case, this information needs to be entered in the **Elevation** plugin preferences.
@@ -87,4 +88,17 @@ As soon as the token was generated, click on `SHOW TOKEN` or the _copy to clipbo
 
 The token has an expiration date. Therefore, it will need to be recreated and reentered from time to time. A dialog will be shown if downloading of SRTM data fails due to an authorization error.
 
-**Note:** It may be necessary to add `LP DAAC Data Pool` to the list of `Approved Applications`. 
+**Note:** It may be necessary to add `LP DAAC Data Pool` to the list of `Approved Applications`.
+
+### Sonny's LiDAR Digital Terrain Models of Europe
+#### General
+[Sonny's LiDAR Digital Terrain Models of Europe](https://sonny.4lima.de/) provides elevation data, which is generally much more accurate than the data provided by NASA Eearthdata. However, as the name says, the data only covers Europe. Therefore, Sonny's elevation data is preferred by the plugin over NASA's elevation data, if a matching file of the user-configured SRTM type _SRTM1_ or _SRTM3_ is available for the current map view.
+
+SRTM1 compatible DTM1 files can be downloaded from https://bit.ly/dtm-europe-1s-v2.
+
+SRTM3 compatible DTM3 files can be downloaded from https://bit.ly/dtm-europe-3s-v2.
+
+#### Manual download
+Sonny's elevation data files can only be downloaded manually. However, no user name and password are needed. With the files being stored on Google Drive, it is not possible to derive download URLs from the expected file names. The files can be downloaded individually. Alternatively, the option to download all files in the respective folder as one or more ZIP big archives can be used. This option takes some time to proceed, but is effectively likely faster than downloading the files individually.
+
+Manually downloaded Earthdata SRTM files need to be placed in the subdirectories `elevation/Sonny LiDAR/DTM1` and `elevation/Sonny LiDAR/DTM3` of the JOSM cache directory. Under Linux, the JOSM cache directory should be located at `$HOME/.cache/JOSM`. It may be necessary to create the directories.
