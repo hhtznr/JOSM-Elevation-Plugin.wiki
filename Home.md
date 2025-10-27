@@ -92,7 +92,7 @@ The token has an expiration date. Therefore, it will need to be recreated and re
 
 ### Sonny's LiDAR Digital Terrain Models of Europe
 #### General
-[Sonny's LiDAR Digital Terrain Models of Europe](https://sonny.4lima.de/) provides elevation data, which is generally much more accurate than the data provided by NASA Eearthdata. However, as the name says, the data only covers Europe. Therefore, Sonny's elevation data is preferred by the plugin over NASA's elevation data, if a matching file of the user-configured SRTM type _SRTM1_ or _SRTM3_ is available for the current map view.
+[Sonny's LiDAR Digital Terrain Models of Europe](https://sonny.4lima.de/) provides elevation data, which is generally much more accurate than the data provided by NASA Earthdata. However, as the name says, the data only covers Europe. Therefore, Sonny's elevation data is preferred by the plugin over NASA's elevation data, if a matching file of the user-configured SRTM type _SRTM1_ or _SRTM3_ is available for the current map view.
 
 SRTM1 compatible DTM1 files can be downloaded from https://bit.ly/dtm-europe-1s-v2.
 
