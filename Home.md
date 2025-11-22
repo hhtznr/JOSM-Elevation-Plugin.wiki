@@ -25,8 +25,7 @@ This wiki page covers installation and basic configuration. For a more detailed 
 
 | Option                                         | Default  | Description |
 | ---------------------------------------------- | -------- | ----------- |
-| Enable Use of Elevation Data                   | true     | Can be used to disable the plugin without the need to uninstall it. |
-| Preferred SRTM Type                            | SRTM1    | The preferred type of SRTM data, either [SRTM1 or SRTM3](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#general). |
+| SRTM Type                                      | SRTM1    | The type of SRTM data to use, either [SRTM1 or SRTM3](https://github.com/hhtznr/JOSM-Elevation-Plugin/wiki/_new#general). |
 | Elevation Value Interpolation                  | bilinear | The type of value interpolation from the SRTM elevation raster data, either `bilinear` interpolation or `none`. With `bilinear`, the elevation value at a map coordinate will be interpolated from the four closest elevation raster values. With `none`, the elevation value with the raster coordinate which is closest to the map coordinate will be picked. |
 | Max. Size of In-Memory Tile Cache              | 128      | The maximum size (MiB) of the cache storing used SRTM tiles in RAM. By practical considerations, the cache size should be set such that at least four SRTM tiles can be stored in RAM. |
 | Enable Elevation Visualization Layer           | true     | Enables a specialized map layer which can display elevation contour lines, hillshade and an elevation raster computed from SRTM data.  |
